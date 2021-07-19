@@ -381,4 +381,4 @@ self.view.growingUniqueTag = @"我是一个特别的view";
 ```
 
 # 6.Pod模块配置项
-如果想去掉某个模块，或者打开模块功能，例如禁用IDFA,可以使用Pod配置，见 [Pod模块配置项](https://github.com/growingio/growingio-sdk-ios-autotracker-cdp/wiki/Pod%E6%A8%A1%E5%9D%97%E9%85%8D%E7%BD%AE%E9%A1%B9)
+如果想去掉某个模块，或者打开模块功能，例如禁用IDFA,可以使用Pod配置，见 [Pod模块配置项](https://github.com/growingio/growingio-sdk-ios-autotracker/wiki/Pod模块配置项)
