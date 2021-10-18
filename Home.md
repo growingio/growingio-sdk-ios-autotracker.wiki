@@ -8,8 +8,4 @@ Welcome to the growingio-sdk-ios-autotracker-cdp wiki!
 具备自动采集基本的用户行为事件，比如点击和页面浏览等行为数据。同时无埋点 SDK是埋点 SDK的一个超集，所以埋点 SDK支持的所有功能，无埋点均可使用。
 
 ### 集成文档
-[埋点 SDK集成文档](https://github.com/growingio/growingio-sdk-ios-autotracker/wiki/埋点-SDK集成文档)
-
-[无埋点 SDK集成文档](https://github.com/growingio/growingio-sdk-ios-autotracker/wiki/无埋点-SDK集成文档)
-
-[Pod模块配置项](https://github.com/growingio/growingio-sdk-ios-autotracker/wiki/Pod模块配置项)
+[集成文档](https://growingio.github.io/growingio-sdk-docs/docs/ios/base/Getting_Started)
